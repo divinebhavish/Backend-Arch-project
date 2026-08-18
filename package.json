@@ -1,0 +1,17 @@
+{
+  "name": "main-project",
+  "version": "1.0.0",
+  "description": "Learning Project",
+  "keywords": [
+    "js",
+    "backend",
+    "api's"
+  ],
+  "license": "ISC",
+  "author": "Bhavishya Mewara",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
